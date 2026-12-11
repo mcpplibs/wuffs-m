@@ -1,3 +1,5 @@
+> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/wuffs) as the `wuffs` feature (`import mcpplibs.mwrap.wuffs;`). This repository and its published packages stay as they are and get no new releases.
+
 # Wuffs
 
 > Wuffs, Google's memory-safe decoders for untrusted file formats, through C++23 modules.
